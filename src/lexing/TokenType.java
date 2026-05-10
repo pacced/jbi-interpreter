@@ -1,0 +1,19 @@
+package lexing;
+
+public enum TokenType {
+    NUMBER,
+    IDENTIFIER,
+
+    PLUS, MINUS, ASTERISK, SLASH,
+    EQUAL,
+    AND, OR, NOT, EQUAL_EQUAL, NOT_EQUAL,
+    LESS, LESS_EQUAL, GREATER, GREATER_EQUAL,
+
+    THEN, DO, ELSE, LBRACE, RBRACE,
+    IF, WHILE, FUN, RETURN,
+    TRUE, FALSE,
+    LPAREN, RPAREN,
+
+    NEWLINE, COMMA,
+    EOF
+}
